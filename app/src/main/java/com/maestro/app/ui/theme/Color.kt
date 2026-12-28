@@ -2,10 +2,11 @@ package com.maestro.app.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Brand palette, shared with the launcher icon: wine, cream and gold.
+// The brand, shared with the launcher icon.
 val Wine = Color(0xFF651C33)
-val Cream = Color(0xFFF3E8D0)
-val Gold = Color(0xFFC8A04A)
+val Parchment = Color(0xFFF3E8D0)
+val Gold = Color(0xFFE0B352)
+val OnGold = Color(0xFF2E1D08)
 
 internal val LightPrimary = Wine
 internal val LightOnPrimary = Color(0xFFFFF8EE)
@@ -47,7 +48,7 @@ internal val DarkSecondary = Color(0xFFE6CB86)
 internal val DarkOnSecondary = Color(0xFF3A2A00)
 internal val DarkSecondaryContainer = Color(0xFF5B4222)
 internal val DarkOnSecondaryContainer = Color(0xFFFBE3A6)
-internal val DarkTertiary = Gold
+internal val DarkTertiary = Color(0xFFC8A04A)
 internal val DarkOnTertiary = Color(0xFF2E2100)
 internal val DarkTertiaryContainer = Color(0xFF5E4713)
 internal val DarkOnTertiaryContainer = Color(0xFFF7DE9E)

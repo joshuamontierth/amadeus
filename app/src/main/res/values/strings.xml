@@ -1,4 +1,76 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Amadeus</string>
+
+    <string name="scores">Scores</string>
+    <string name="keep_playing">Keep playing</string>
+    <string name="add_pdf">Add PDF</string>
+    <string name="try_sample">Try a sample</string>
+    <string name="gestures">Gestures</string>
+    <string name="about">About</string>
+    <string name="page_of">Page %1$d of %2$d</string>
+    <string name="pages_of">Pages %1$d and %2$d of %3$d</string>
+    <plurals name="page_count">
+        <item quantity="one">%d page</item>
+        <item quantity="other">%d pages</item>
+    </plurals>
+    <string name="joined">%1$s, %2$s</string>
+    <string name="more_for">More for %1$s</string>
+    <string name="edit_details">Edit details</string>
+    <string name="remove">Remove</string>
+    <string name="title">Title</string>
+    <string name="composer">Composer</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="remove_title">Remove %1$s?</string>
+    <string name="remove_body">This deletes the copy in Amadeus. The PDF you added it from stays where it is.</string>
+    <string name="cant_open">That PDF couldn’t be opened. It may be damaged or locked with a password.</string>
+    <string name="cant_add_some">Some of those PDFs couldn’t be opened. They may be damaged or locked with a password.</string>
+
+    <string name="page_view">Page view</string>
+    <string name="page">Page</string>
+    <string name="paper">Paper</string>
+    <string name="paper_parchment">Parchment</string>
+    <string name="paper_white">White</string>
+    <string name="paper_dark">Dark</string>
+    <string name="half_pages">Turn half a page at a time</string>
+    <string name="half_pages_about">The next page comes in at the top while you finish the bottom.</string>
+    <string name="trim_margins">Trim empty margins</string>
+    <string name="gesture_setup">Gesture setup</string>
+    <string name="page_drawing">Page %1$d</string>
+
+    <string name="status_off">Gestures off</string>
+    <string name="status_no_camera">Can’t use the front camera</string>
+    <string name="status_no_face">Looking for your face</string>
+    <string name="status_settling">Waiting for you to settle</string>
+    <string name="status_ready">Ready</string>
+    <string name="allow_camera">Allow camera</string>
+    <string name="open_settings">Open Android settings</string>
+    <string name="needs_camera">Amadeus needs the camera to see your gestures.</string>
+
+    <string name="next_page">Next page</string>
+    <string name="go_back">Back a page</string>
+    <string name="turn_with">Turn pages with</string>
+    <string name="head">Head flick</string>
+    <string name="head_about">Turn quickly to one side and straight back.</string>
+    <string name="head_try">Flick your head right, then left</string>
+    <string name="mouth">Mouth</string>
+    <string name="mouth_about">Slide your mouth to one side and hold it there briefly. Not for singers, wind or brass.</string>
+    <string name="mouth_try">Slide your mouth right, then left</string>
+    <string name="wink">Wink</string>
+    <string name="wink_about">Hold a wink briefly, with one eye or the other. Needs good light.</string>
+    <string name="wink_try">Wink your right eye, then your left</string>
+    <string name="blinks">Blinks</string>
+    <string name="blinks_about">Blink twice for the next page. Keep both eyes shut briefly to go back.</string>
+    <string name="blinks_try">Blink twice quickly</string>
+    <string name="swap">Swap next and back</string>
+    <string name="sensitivity">Sensitivity</string>
+    <string name="less_sensitive">Fewer accidental turns</string>
+    <string name="more_sensitive">Smaller movements</string>
+
+    <string name="about_privacy">Camera pictures are read on this device and are never saved or sent. Amadeus can’t use the internet.</string>
+    <string name="licences">Open-source licences</string>
+    <string name="version">Version %1$s</string>
 </resources>

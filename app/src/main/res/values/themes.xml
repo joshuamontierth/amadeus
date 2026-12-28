@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Plain platform theme; the UI itself is drawn by Jetpack Compose / Material3. -->
-    <style name="Theme.Amadeus" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">@color/window_background</item>
-        <item name="android:statusBarColor">@color/window_background</item>
-        <item name="android:navigationBarColor">@color/window_background</item>
-        <item name="android:windowLightStatusBar">true</item>
+    <!-- Only the window before the first frame; the interface is drawn by Compose. -->
+    <style name="Theme.Amadeus" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/wine</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
 </resources>

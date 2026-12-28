@@ -1,15 +1,10 @@
 package com.maestro.app.ui.theme
 
-import android.app.Activity
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.SideEffect
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalView
-import androidx.core.view.WindowCompat
 
 private val LightColors = lightColorScheme(
     primary = LightPrimary,
@@ -87,20 +82,11 @@ private val DarkColors = darkColorScheme(
     surfaceContainerHighest = DarkSurfaceContainerHighest
 )
 
-/** The brand palette only: wallpaper-derived (dynamic) colour is deliberately not used. */
+/** The brand palette only: colours taken from the wallpaper are deliberately not used. */
 @Composable
-fun AmadeusTheme(darkTheme: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
-    val view = LocalView.current
-    val activity = LocalContext.current as? Activity
-    if (!view.isInEditMode && activity != null) {
-        SideEffect {
-            val controller = WindowCompat.getInsetsController(activity.window, view)
-            controller.isAppearanceLightStatusBars = !darkTheme
-            controller.isAppearanceLightNavigationBars = !darkTheme
-        }
-    }
+fun AmadeusTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = if (darkTheme) DarkColors else LightColors,
+        colorScheme = if (dark) DarkColors else LightColors,
         typography = AmadeusTypography,
         content = content
     )
